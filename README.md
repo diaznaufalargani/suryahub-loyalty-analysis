@@ -2,7 +2,7 @@
 
 **No. Members spent 6.2% less per purchase than non-members, and the gap could still be chance.** I recommended a randomized test before the program grows.
 
-[Interactive case study (Indonesian)](https://prixanss.github.io/#karya-suryahub) · [Slide deck (PDF)](https://prixanss.github.io/berkas/suryahub.pdf)
+[Interactive case study (Indonesian)](https://diaznaufalargani.github.io/#karya-suryahub) · [Slide deck (PDF)](https://diaznaufalargani.github.io/berkas/suryahub.pdf)
 
 ![Average purchase: non-members 4.38 million rupiah, members 4.10 million rupiah](images/members.png)
 
