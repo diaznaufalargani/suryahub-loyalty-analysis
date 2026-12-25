@@ -1,0 +1,6 @@
+Customer_ID,Customer_Loyalty_Program_Member,Purchase_Amount,Purchase_Channel
+A01,TRUE,90000,Online
+A02,TRUE,60000,Mixed
+A02,TRUE,60000,In-Store
+A03,FALSE,100000,Online
+A04,FALSE,100000,Mixed
