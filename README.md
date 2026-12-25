@@ -21,6 +21,16 @@
 
 ![95% confidence interval of the gap, from −629 to +86 thousand rupiah](images/confidence.png)
 
+## Dashboard
+
+I built the dashboard in Looker Studio with five pages. These two cover the loyalty program and the sales channels. Labels are in Indonesian.
+
+![Looker Studio page "Loyalty Program Effectiveness": 500 customers, 51.2% of them members, and total revenue of 1.06 billion rupiah from non-members and 1.04 billion from members](images/dashboard-loyalty.png)
+
+![Looker Studio page "Channel & Social Media Influence": revenue share of 36.4% mixed, 32.4% online and 31.2% in-store](images/dashboard-channels.png)
+
+The dashboard leaves out three purchases worth Rp13.5 million in total, or 0.6% of revenue. Without them the gap is 6.1% instead of 6.2%, so the finding does not change. The results above use all 500 purchases.
+
 ## Data check
 
 Two rows share one customer ID but differ in channel and rating. I kept both, then ran the query again without them. The gap became 5.6% and the direction stayed the same.
